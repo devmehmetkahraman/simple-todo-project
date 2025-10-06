@@ -1,2 +1,22 @@
-# simple-todo-project1
-Web3 project
+# Simple-todo-Project
+
+//importlar
+import Nat "mo:base/Nat";
+import Nat64 "mo:base/Nat64";
+import Cycles "mo:base/ExperimentalCycles";
+
+//canister
+actor HiDust {
+
+  // değişkenler
+  // let-> immutable
+  // var -> mutable
+  let limit = 10_000_000;
+
+  //fonksiyonlar (query, update)
+  public func wallet_balance() : async Nat {
+    // return -> return ...;
+    // return -> ...;
+    return Cycles.balance();
+    //return Cycles.balance();
+  };
